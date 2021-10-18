@@ -1,1 +1,1 @@
-Welcome to the foodweather wiki!
+API에 대한 설명은 Backend로 가서 보시길 바랍니다
